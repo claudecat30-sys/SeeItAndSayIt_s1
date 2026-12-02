@@ -8,5 +8,15 @@
 window.VIDLIST={
 };
 window.VIDEXTRA={
+  /* ABC Song 字母歌的伴奏版（沒有人聲，給全班跟著唱）：和有人聲的 song-abc 出現在同一段（第 1–9 次課） */
+  1:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'warm'}],
+  2:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'warm'}],
+  3:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'warm'}],
+  4:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'warm'}],
+  5:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'warm'}],
+  6:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'warm'}],
+  7:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'rev'}],
+  8:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'rev'}],
+  9:[{id:'song-abc-kara',t:'ABC Song 字母歌（伴奏版）',seg:'alpha'}],
   // 1:[{id:'c01-extra1',t:'第 1 次課 加映：打招呼歌',seg:'warm'}],
 };
