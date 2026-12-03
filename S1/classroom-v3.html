@@ -1577,7 +1577,7 @@ body.land.cls .lp4 .bkw{height:calc(720px - 150px)}
 .lp4 .dlbox{max-height:676.8px}
 .lp4 .dlbox img,.lp4 .dlbox video{max-height:489.6px}
 .lp4 .ehov img{max-height:619.2px}
-.lp4 .xbigc img,.lp4 .xbigc .ep{max-height:432px}</style><style id="imcss">#w1,[data-a="wx"]{display:none!important}</style><!--SIS_SKIN--><link rel="stylesheet" href="../ui/skin.css?v=20261214m"><script src="../ui/rec.js?v=20261214m" defer></script><script src="../ui/paper.js?v=20261214m" defer></script><script src="../ui/back.js?v=20261214m" defer></script><!--/SIS_SKIN--></head><body class="cls"><header id="top"></header><main id="app"></main>
+.lp4 .xbigc img,.lp4 .xbigc .ep{max-height:432px}</style><style id="imcss">#w1,[data-a="wx"]{display:none!important}</style><!--SIS_SKIN--><link rel="stylesheet" href="../ui/skin.css?v=20261215k"><script src="../ui/rec.js?v=20261215k" defer></script><script src="../ui/paper.js?v=20261215k" defer></script><script src="../ui/back.js?v=20261215k" defer></script><!--/SIS_SKIN--></head><body class="cls"><header id="top"></header><main id="app"></main>
 <script>window.ROLE='cls';window.LPMODE=0;window.CFG={"en": "US", "zh": "TW", "im": "line"};</script><script src="videos/videos.js"></script><script src="img/art.js"></script>
 <script>/* S1 第一級 — 題庫與內容資料（簡體源檔案，繁體版由構建腳本轉換） */
 window.D=(()=>{
@@ -3724,7 +3724,7 @@ function clsFlow(s){const g=gameOf(s.n,0),g2=gameOf(s.n,1);
   [15,s.rd?'🔤':'🔊',s.rd?'讀本 Lesson '+RDN[s.rd]:'自然發音',s.rd?{k:'reader',rd:s.rd}:{k:'phon'}],[12,'🧩',s.act?PAPERS['a'+s.act].t:'對話練習',s.act?{k:'paper',id:'a'+s.act}:{k:'dlg'}],[10,'🏅','劍橋模式英檢',{k:'cam'}],[10,GNAME[g2][0],'遊戲：'+GNAME[g2][1],{k:'game',g:g2}],[3,'📮','派作業',{k:'hw'}]]}
 let CS=null,CI=0;
 function clsSess(s){document.body.classList.add('cls');CS=s;setTop(`第 ${s.n} 次課 · ${s.les}`,'#home');const fl=withBreak(clsFlow(s),0,2,[10,'☕','下課休息 10 分鐘',{k:'brk'}]);
- app.innerHTML=`<div class="tabs">${fl.map((f,i)=>`<button data-step="${i}"><span class="ti">${f[1]}</span><span>${esc(f[2])}</span><small>${f[0]} 分</small></button>`).join('')}</div>
+ app.innerHTML=`<div class="tabs">${fl.map((f,i)=>`<button data-step="${i}"><span class="ti">${f[1]}</span><span>${/*tabSeg*/('<i class="tsg">'+esc(f[2]).replace(/：/g,'：').replace(/ · /g,' ·').replace(/([一-鿿]{2}) (?=[A-Za-z0-9].{2,})/g,'$1').replace(//g,'</i><i class="tsg">').replace(//g,'</i> <i class="tsg">')+'</i>').replace(/<i class="tsg"><\/i>/g,'')/*/tabSeg*/}</span><small>${f[0]} 分</small></button>`).join('')}</div>
  <div class="row" style="justify-content:space-between;margin:6px 0"><span id="tmr" class="pill o" style="font-size:1.1em"></span>${scoreBar()}${toolBtns()}</div><div id="stage" class="card"></div>`;
  window.STAGE=$('#stage');const go=i=>{CI=i;$$('[data-step]').forEach((x,j)=>x.classList.toggle('on',j===i));startTimer(fl[i][0]);TTS.stop();runStep(fl[i][3],s)};
  $$('[data-step]').forEach(b=>b.onclick=()=>go(+b.dataset.step));go(0)}
