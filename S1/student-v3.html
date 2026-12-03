@@ -1577,7 +1577,7 @@ body.land.cls .lp4 .bkw{height:calc(720px - 150px)}
 .lp4 .dlbox{max-height:676.8px}
 .lp4 .dlbox img,.lp4 .dlbox video{max-height:489.6px}
 .lp4 .ehov img{max-height:619.2px}
-.lp4 .xbigc img,.lp4 .xbigc .ep{max-height:432px}</style><style id="imcss">#w1,[data-a="wx"]{display:none!important}</style><!--SIS_SKIN--><link rel="stylesheet" href="../ui/skin.css?v=20261211f"><script src="../ui/rec.js?v=20261211f" defer></script><script src="../ui/paper.js?v=20261211f" defer></script><script src="../ui/back.js?v=20261211f" defer></script><!--/SIS_SKIN--></head><body class=""><header id="top"></header><main id="app"></main>
+.lp4 .xbigc img,.lp4 .xbigc .ep{max-height:432px}</style><style id="imcss">#w1,[data-a="wx"]{display:none!important}</style><!--SIS_SKIN--><link rel="stylesheet" href="../ui/skin.css?v=20261214d"><script src="../ui/rec.js?v=20261214d" defer></script><script src="../ui/paper.js?v=20261214d" defer></script><script src="../ui/back.js?v=20261214d" defer></script><!--/SIS_SKIN--></head><body class=""><header id="top"></header><main id="app"></main>
 <script>window.ROLE='stu';window.LPMODE=0;window.CFG={"en": "US", "zh": "TW", "im": "line"};</script><script src="videos/videos.js"></script><script src="img/art.js"></script>
 <script>/* S1 第一級 — 題庫與內容資料（簡體源檔案，繁體版由構建腳本轉換） */
 window.D=(()=>{
@@ -3057,7 +3057,7 @@ function dubView(k){const d=DUB[k];if(!d)return dubList();setTop('配音：'+d.t
  app.innerHTML=`<div class="card"><div id="dmed" style="text-align:center"><img src="${IMG(d.img)}" style="max-width:100%;max-height:52vh;border-radius:12px"></div>
  <div class="row" style="margin-top:8px"><label class="btn sm sec">🎞️ 選本課動畫影片<input type="file" accept="video/*" id="vf" hidden></label><button class="btn sm" id="pall">▶ 播放我的配音</button><button class="btn sm acc" id="mix">合成並傳給老師</button></div></div>
  <div class="card dlg">${d.lines.map((l,j)=>`<div class="ln"><b>${j+1}</b><span class="tx en">${esc(l)}</span>${sayB(l)}${recBtn('dub_'+k+'_'+j)}</div>`).join('')}</div>`;
- $('#vf').onchange=e=>{const f=e.target.files[0];if(f)$('#dmed').innerHTML=`<video class="vid" src="${URL.createObjectURL(f)}" controls muted playsinline></video>`};
+ $('#vf').onchange=e=>{const f=e.target.files[0];if(f)$('#dmed').innerHTML=`<video class="vid" src="${URL.createObjectURL(f)}" controls muted playsinline></video>`};/*dubBuiltin*/{const _a=(typeof ANIM!=='undefined'?ANIM:[]).find(a=>a.t===d.t&&a.f);if(_a){const _l=$('#vf').closest('label');if(_l)_l.onclick=e=>{e.preventDefault();$('#dmed').innerHTML=`<video class="vid" src="${_a.f}" controls muted playsinline></video>`;const v=$('#dmed video');if(v)v.play().catch(()=>{})}}}/*/dubBuiltin*/
  const blobs=()=>d.lines.map((_,j)=>REC.store['dub_'+k+'_'+j]).filter(Boolean);
  $('#pall').onclick=async()=>{const bs=blobs();if(!bs.length)return toast('還沒有錄音');const v=$('#dmed video');if(v){v.currentTime=0;v.play()}for(const b of bs){await REC.playBlob(b)}};
  $('#mix').onclick=async()=>{const bs=blobs();if(bs.length<d.lines.length)return toast(`還有 ${d.lines.length-bs.length} 句沒錄`);
